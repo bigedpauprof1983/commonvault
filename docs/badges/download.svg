@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64" role="img" aria-label="Download add-on">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd48a"/><stop offset=".5" stop-color="#f0a53c"/><stop offset="1" stop-color="#c46f1f"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="bx"><rect x="2" y="2" width="296" height="60" rx="30"/></clipPath></defs>
+<rect x="2" y="2" width="296" height="60" rx="30" fill="url(#bg)"/><rect x="2" y="2" width="296" height="30" fill="url(#sh)" clip-path="url(#bx)"/>
+<g clip-path="url(#bx)" fill="#fff" fill-opacity=".14"><circle cx="250" cy="18" r="9"/><circle cx="272" cy="40" r="12"/><circle cx="232" cy="50" r="6"/></g>
+<rect x="2.5" y="2.5" width="295" height="59" rx="29.5" fill="none" stroke="#7a3f0e" stroke-opacity=".5"/>
+<circle cx="36" cy="32" r="19" fill="#3a2410" fill-opacity=".85"/>
+<path d="M36 22v14m-6-6l6 6 6-6M28 42h16" stroke="#ffd48a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="168" y="40" text-anchor="middle" font-family="Segoe UI,Verdana,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#2a1606">Download add-on</text></svg>
